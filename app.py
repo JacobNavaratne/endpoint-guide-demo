@@ -8,7 +8,7 @@ def index():
 
 @app.route('/api', methods=['GET'])
 def api():
-    return jsonify({"message": "Hello World", "status": "sucess"})
+    return jsonify({"message": "Hello World", "status": "success"})
 
 if __name__ == '__main__':
     app.run(port=5000, debug=True)
